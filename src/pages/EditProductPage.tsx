@@ -15,7 +15,6 @@ const EditProductPage: React.FC = () => {
     return <div>Không tìm thấy sản phẩm.</div>;
   }
 
-  // Tách 'id' ra khỏi 'initialData' vì form chỉ cần ProductFormData
   const { id: productId, ...initialData } = productToEdit;
 
   const handleSubmit = (data: ProductFormData) => {

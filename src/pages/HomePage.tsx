@@ -19,7 +19,6 @@ const HomePage: React.FC = () => {
   });
   const [currentPage, setCurrentPage] = useState(1);
 
-  // 1. Lọc và tìm kiếm
   const filteredProducts = useMemo(() => {
     return state.products
       .filter(product =>
@@ -36,7 +35,6 @@ const HomePage: React.FC = () => {
       );
   }, [state.products, searchTerm, filter]);
 
-  // 2. Phân trang
   const totalPages = Math.ceil(filteredProducts.length / ITEMS_PER_PAGE);
   const paginatedProducts = useMemo(() => {
     const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;

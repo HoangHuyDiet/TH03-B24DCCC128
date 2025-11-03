@@ -1,6 +1,5 @@
 import { Product } from '../types';
 
-// Bạn có thể thay thế hoàn toàn mảng này
 export const initialProducts: Product[] = [
   { id: 1, ten: 'Bàn phím cơ Akko', danhMuc: 'Điện tử', gia: 1200000, soLuong: 20, moTa: 'Bàn phím cơ mới nhất' },
   { id: 2, ten: 'Truyện tranh Conan', danhMuc: 'Sách', gia: 20000, soLuong: 100, moTa: 'Tập 100 đặc biệt' },
